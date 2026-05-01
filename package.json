@@ -1,0 +1,53 @@
+{
+  "name": "@bolttx/mcp-server",
+  "version": "0.2.0",
+  "description": "MCP server for BoltTx — submit Solana transactions and use BoltTx as your RPC through any MCP-compatible AI agent.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "bolttx",
+    "solana",
+    "solana-rpc",
+    "transaction",
+    "ai-agent"
+  ],
+  "author": "BoltTx <contact@bolttx.io>",
+  "homepage": "https://bolttx.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BoltTx-io/bolttx-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/BoltTx-io/bolttx-mcp-server/issues",
+    "email": "contact@bolttx.io"
+  },
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "bolttx-mcp-server": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  }
+}
